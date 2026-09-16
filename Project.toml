@@ -18,10 +18,10 @@ SparseArrayKitSparseArrays = "SparseArrays"
 
 [compat]
 Aqua = "0.8"
-LinearAlgebra = "1"
+LinearAlgebra = "1, < 0.0.1"
 PackageExtensionCompat = "1"
 Random = "1"
-SparseArrays = "1"
+SparseArrays = "1, < 0.0.1"
 Strided = "2"
 TensorOperations = "5"
 Test = "1"
